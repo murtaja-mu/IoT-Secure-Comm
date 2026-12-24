@@ -1,0 +1,25 @@
+# Python and virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+
+# Generated PKI material
+certs/*.key
+certs/*.crt
+certs/*.csr
+certs/*.srl
+certs/*.pem
+!certs/.gitkeep
+
+# OS, editor, and log files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

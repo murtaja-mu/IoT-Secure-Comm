@@ -1,0 +1,5 @@
+paho-mqtt>=2.1.0
+cryptography>=42.0.0
+# Tested with Python 3.12+
+paho-mqtt==2.2.0
+cryptography==51.0.1
