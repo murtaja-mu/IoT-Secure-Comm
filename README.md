@@ -10,7 +10,7 @@ A defense-in-depth IoT telemetry demonstration built for cybersecurity governanc
 - Attack rejection: **100%** in the supplied evidence set
 
 ## Architecture
-
+ 
 ```mermaid
 flowchart LR
     S[sensors.py<br/>Virtual telemetry]
